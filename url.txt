@@ -1,1 +1,1 @@
-https://wash-maybe-deadline-steam.trycloudflare.com
+https://api.trycloudflare.com
