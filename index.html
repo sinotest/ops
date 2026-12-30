@@ -27,6 +27,6 @@ d.innerHTML="连接失败，请稍后重试。<br>若持续失败请联系管理
 function fetchUrl(src,alt){fetch(src+"?t="+Date.now(),{cache:"no-store"})
 .then(function(r){if(!r.ok)throw 0;return r.text()})
 .then(function(t){var u=t.trim();if(!/^https?:\/\//.test(u))throw 0;go(u)})
-.catch(function(){if(src===FALLBACK){fail()}else{fetchUrl(FALLBACK)}});}
-fetchUrl("url.txt");
+.catch(function(){if(src===FALLBACK){fetchUrl("url.txt")}else{fail()}});}
+fetchUrl(FALLBACK);
 </script></body></html>
